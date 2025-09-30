@@ -1,0 +1,10 @@
+20:46:47 **** Build of configuration Debug for project bno055Can ****
+make -j8 all 
+arm-none-eabi-size  bno055Can.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10404	     12	   1644	  12060	   2f1c	bno055Can.elf
+Finished building: default.size.stdout
+ 
+
+20:46:48 Build Finished. 0 errors, 0 warnings. (took 560ms)
+

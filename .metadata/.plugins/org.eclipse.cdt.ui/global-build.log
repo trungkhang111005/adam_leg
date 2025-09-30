@@ -1,0 +1,305 @@
+21:10:24 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33948	     92	   2124	  36164	   8d44	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:10:28 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+   text	   data	    bss	    dec	    hex	filename
+  33948	     92	   2124	  36164	   8d44	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+21:25:07 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33948	     92	   2124	  36164	   8d44	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:30:50 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33948	     92	   2124	  36164	   8d44	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:31:36 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33948	     92	   2124	  36164	   8d44	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:34:33 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33988	     92	   2124	  36204	   8d6c	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:41:56 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+   text	   data	    bss	    dec	    hex	filename
+  33988	     92	   2124	  36204	   8d6c	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+21:49:11 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34092	     92	   2124	  36308	   8dd4	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:51:05 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34100	     92	   2124	  36316	   8ddc	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:51:21 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+   text	   data	    bss	    dec	    hex	filename
+  34100	     92	   2124	  36316	   8ddc	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+21:53:23 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33988	     92	   2124	  36204	   8d6c	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+21:55:01 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  33988	     92	   2124	  36204	   8d6c	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:06:49 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34068	     92	   2124	  36284	   8dbc	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:11:33 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34076	     92	   2124	  36292	   8dc4	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:12:52 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.d" -MT"Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.o"
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34124	     92	   2124	  36340	   8df4	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:14:05 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34084	     92	   2124	  36300	   8dcc	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:15:38 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:20: warning: variable 'roll' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |                    ^~~~
+../Core/Src/main.c:125:9: warning: variable 'heading' set but not used [-Wunused-but-set-variable]
+  125 |   float heading=0, roll=0, pitch=0;
+      |         ^~~~~~~
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34124	     92	   2124	  36340	   8df4	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 
+22:17:30 **** Incremental Build of configuration Debug for project Xiaomi_CAN ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/can.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/can.d" -MT"Core/Src/can.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/can.o"
+arm-none-eabi-gcc -o "Xiaomi_CAN.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\trung\STM32CubeIDE\programmer_workspace\Xiaomi_CAN\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Xiaomi_CAN.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Xiaomi_CAN.elf
+ 
+arm-none-eabi-size  Xiaomi_CAN.elf 
+arm-none-eabi-objdump -h -S Xiaomi_CAN.elf  > "Xiaomi_CAN.list"
+   text	   data	    bss	    dec	    hex	filename
+  34116	     92	   2124	  36332	   8dec	Xiaomi_CAN.elf
+Finished building: default.size.stdout
+ 
+Finished building: Xiaomi_CAN.list
+ 

@@ -1,0 +1,6 @@
+../Core/Src/bno055.c:10:19:bno_tx	24	static
+../Core/Src/bno055.c:14:6:uart2_flush_rx	16	static
+../Core/Src/bno055.c:30:19:bno_rx	24	static
+../Core/Src/bno055.c:37:19:bno_read_retry	32	static
+../Core/Src/bno055.c:89:19:bno_write_retry	40	static
+../Core/Src/bno055.c:143:19:bno_to_ndof	16	static

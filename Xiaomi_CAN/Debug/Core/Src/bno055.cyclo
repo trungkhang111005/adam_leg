@@ -1,0 +1,6 @@
+../Core/Src/bno055.c:10:19:bno_tx	1
+../Core/Src/bno055.c:14:6:uart2_flush_rx	3
+../Core/Src/bno055.c:30:19:bno_rx	1
+../Core/Src/bno055.c:37:19:bno_read_retry	9
+../Core/Src/bno055.c:89:19:bno_write_retry	11
+../Core/Src/bno055.c:143:19:bno_to_ndof	4
